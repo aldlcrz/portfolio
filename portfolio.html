@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #222; /* Dark background */
+            color: #ddd; /* Light grey text */
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        .container {
+            background-color: #333; /* Slightly lighter background */
+            padding: 20px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            position: relative; /* For positioning the image */
+        }
+        .profile-pic {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 80px; /* Adjust size as needed */
+            height: 80px; /* Adjust size as needed */
+            border-radius: 50%; /* Circular image */
+            border: 2px solid #fff; /* White border */
+        }
+        h1 {
+            font-size: 2.5em;
+            text-align: center;
+            color: #fff; /* White for header */
+            margin-top: 100px; /* Adjust to make space for the image */
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.8); /* Glowing effect */
+        }
+        h2 {
+            font-size: 1.8em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        p {
+            margin: 0;
+            line-height: 1.5;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill {
+            background-color: #444; /* Grey background for skills */
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="ailo.jpg" alt="Ailo DelaCruz" class="profile-pic"> <!-- Replace with your photo URL -->
+        <h1>Ailo DelaCruz</h1>
+        
+        <div class="section">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Python</div>
+                <div class="skill">Business Analytics</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <p>Bachelor of Information Technology, Major in Business Analytics at 
+            Laguna University,</p>
+        </div>
+
+</body>
+</html>
