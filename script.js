@@ -118,4 +118,51 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 1000);
         });
     }
+
+    // 5. Project Screenshot Lightbox Modal
+    const imageModal = document.getElementById('imageModal');
+    const imageModalImg = document.getElementById('imageModalImg');
+    const imageModalTitle = document.getElementById('imageModalTitle');
+    const imageModalClose = document.querySelector('.image-modal-close');
+    const previewTriggers = document.querySelectorAll('.project-preview-trigger');
+
+    if (imageModal && imageModalImg && imageModalTitle) {
+        const closeModal = () => {
+            imageModal.classList.remove('open');
+            imageModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        };
+
+        previewTriggers.forEach(trigger => {
+            trigger.addEventListener('click', (e) => {
+                e.preventDefault();
+                const src = trigger.getAttribute('data-preview-src');
+                const title = trigger.getAttribute('data-preview-title') || 'Project Preview';
+                if (src) {
+                    imageModalImg.src = src;
+                    imageModalImg.alt = title;
+                    imageModalTitle.textContent = title;
+                    imageModal.classList.add('open');
+                    imageModal.setAttribute('aria-hidden', 'false');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+        });
+
+        if (imageModalClose) {
+            imageModalClose.addEventListener('click', closeModal);
+        }
+
+        imageModal.addEventListener('click', (e) => {
+            if (e.target === imageModal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && imageModal.classList.contains('open')) {
+                closeModal();
+            }
+        });
+    }
 });
